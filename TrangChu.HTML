@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Verse</title>
+    <link rel="stylesheet" href="TrangChu.CSS">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="navbar-container">
+                <!-- Logo -->
+                <a href="#" class="logo">
+                    <img src="IMG/logo100.png" alt="Logo" class="logo-image">
+                </a>
+
+                <!-- Thanh tìm kiếm -->
+                <div class="search-container">
+                    <input type="text" placeholder="Tìm kiếm sách..." class="search-input">
+                    <button type="submit" class="search-button">🔍</button>
+                </div>
+
+                <!-- Liên kết điều hướng -->
+                <ul class="nav-links">
+                    <li><a href="TrangChu.HTML">Trang chủ</a></li>
+                    <li><a href="TheLoai.HTML">Thể loại</a></li>
+                    <li><a href="BookReview.HTML">Book Review</a></li>
+                    <li><a href="Login.HTML">Login</a></li>
+                    <li class="cart">
+                        <a href="DonHang.HTML">
+                            <div class="cart-icon">
+                                <img src="IMG/logo-removebg-preview (2).png" alt="Giỏ hàng">
+                            </div>
+                            <span id="cart-count">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+</body>
+
+</html>
+
+
+<!-- Banner -->
+<section class="banner">
+    <h1>BOOK VERSE</h1>
+    <p>UNIVERSE OF KNOWLEDGE</p>
+</section>
+
+<!-- Phần sách bán chạy -->
+<main>
+    <section class="sach-ban-chay">
+        <h2>Sách bán chạy</h2>
+        <div class="books">
+            <div class="book">
+                <img src="IMG/Sach1.jpg" alt="Chat với René Descartes">
+                <p>Chat với René Descartes</p>
+                <span>70.000đ</span>
+                <button onclick="addToCart()">Đặt hàng</button>
+            </div>
+            <div class="book">
+                <img src="IMG/Sach2.jpg" alt="Tôi là ai?">
+                <p>Tôi là ai?</p>
+                <span>126.000đ</span>
+                <button onclick="addToCart()">Đặt hàng</button>
+            </div>
+            <div class="book">
+                <img src="IMG/Sach4.jpg" alt="Lá thư thách đấu gửi Kudo Shinichi">
+                <p>Lá thư thách đấu gửi Kudo Shinichi</p>
+                <span>89.000đ</span>
+                <button onclick="addToCart()">Đặt hàng</button>
+            </div>
+
+        </div>
+    </section>
+</main>
+<main>
+
+    <div class="books">
+        <div class="book">
+            <img src="IMG/Sach3.jpg" alt="Sherlock Holmes
+                    Aoyama Gosho">
+            <p>Sherlock Holmes
+                Aoyama Gosho</p>
+            <span>50.000đ</span>
+            <button onclick="addToCart()">Đặt hàng</button>
+        </div>
+        <div class="book">
+            <img src="IMG/Sach5.jpg" alt="Chỉ cần mẩu khăn giấy
+            Dan Roam">
+            <p>Chỉ cần mẩu khăn giấy
+                Dan Roam</p>
+            <span>94.000đ</span>
+            <button onclick="addToCart()">Đặt hàng</button>
+        </div>
+        <div class="book">
+            <img src="IMG/Sach6.jpg" alt="Give and take
+            Adam grant">
+            <p>Give and take
+                Adam grant</p>
+            <span>112.000đ</span>
+            <button onclick="addToCart()">Đặt hàng</button>
+        </div>
+    </div>
+</main>
+<section class="cau-noi-tac-gia">
+    <h2>Câu nói tâm đắc của tác giả</h2>
+    <div class="danh-sach-cau-noi">
+        <div class="cau-noi">
+            <img src="IMG/dale-carnegie-gettyimages-515180032.jpg" alt="Tác giả 1">
+            <p>"Nâng cao ý nghĩa của đời sống là trách nhiệm lớn lao nhất mà một người phải gánh vác."</p>
+            <p>- Dale Carnegie</p>
+        </div>
+        <div class="cau-noi">
+            <img src="IMG/TacGia2.jpeg" alt="Tác giả 2">
+            <p>"Cái gì không thách thức, cái đó sẽ không thay đổi."</p>
+            <p>- Rosie Nguyễn</p>
+        </div>
+        <div class="cau-noi">
+            <img src="IMG/tacGia3.jpeg" alt="Tác giả 3">
+            <p>"Không ai có thể lấy đi ý chí tự do của bạn khi bạn có niềm tin và ý chí."</p>
+            <p>- Viktor Frankl</p>
+        </div>
+    </div>
+</section>
+
+
+
+<section class="phan-hoi">
+    <h2>Feedback Khách hàng</h2>
+    <div class="danh-sach-phan-hoi">
+        <div class="phan-hoi-item">
+            <img src="IMG/avatar1.jpeg" alt="Avatar">
+            <p><strong>Minh Anh - Minnie:</strong> Cốt truyện sâu sắc và ý nghĩa - Khúc hoan chạm thực cuộc sống
+                trẻ em vùng quê Việt Nam.</p>
+        </div>
+        <div class="phan-hoi-item">
+            <img src="IMG/avatar2.jpg" alt="Avatar">
+            <p><strong>Khánh Duy - DuyK:</strong> Cốt truyện nhẹ nhàng, dễ tiếp cận - Lồng ghép bài học cuộc
+                sống trong từng hành trình của nhân vật.</p>
+        </div>
+        <div class="phan-hoi-item">
+            <img src="IMG/avatar3.jpeg" alt="Avatar">
+            <p><strong>Khánh Duy - DuyK:</strong> Cốt truyện ly kỳ, hồi hộp – Xây dựng tình tiết chặt chẽ và
+                cuốn hút đến trang cuối. (Sự im lặng của bầy cừu)</p>
+        </div>
+
+    </div>
+</section>
+
+<footer class="chan-trang">
+    <div class="chan-trang-logo">
+        <img src="IMG/logo100.png" alt="Logo" />
+    </div>
+    <div class="chan-trang-mang-xa-hoi">
+        <a href="#"><img src="IMG/Facebook-removebg-preview.png" alt="Facebook"></a>
+        <a href="#"><img src="IMG/instagrom-removebg-preview.png" alt="Instagram"></a>
+        <a href="#"><img src="IMG/tiktok-removebg-preview.png" alt="TikTok"></a>
+        <a href="#"><img src="IMG/Zalo-removebg-preview.png" alt="Zalo"></a>
+    </div>
+    <div class="chan-trang-thong-tin">
+        <p><span>📍</span> Số 6-8 Đường Láng, Đống Đa, Hà Nội</p>
+        <p><span>✉️</span> contact@bookverse.com</p>
+    </div>
+    <a href="tel:+1234567890" class="call-button">
+        <i class="fas fa-phone"></i>
+    </a>
+
+    <a href="IMG/https://zalo.me/0355006639" class="chat-button">
+        <i class="fas fa-comments"></i>
+    </a>
+    <script>
+    </script>
+    <script src="IMG/https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="IMG/https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.3/dist/umd/popper.min.js"></script>
+    <script src="IMG/https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script src="IMG/https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+</footer>
+<script src="TrangChu.JS"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link rel="stylesheet" href="Register.CSS">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="navbar-container">
+                <!-- Logo -->
+                <a href="#" class="logo">
+                    <img src="IMG/logo100.png" alt="Logo" class="logo-image">
+                </a>
+
+            
+                <div class="search-container">
+                    <input type="text" placeholder="Tìm kiếm sách..." class="search-input">
+                    <button type="submit" class="search-button">🔍</button>
+                </div>
+
+                <!-- Liên kết điều hướng -->
+                <ul class="nav-links">
+                    <li><a href="TrangChu.HTML">Trang chủ</a></li>
+                    <li><a href="TheLoai.HTML">Thể loại</a></li>
+                    <li><a href="BookReview.HTML">Book Review</a></li>
+                    <li><a href="Login.HTML">Login</a></li>
+                    <li class="cart">
+                        <a href="DonHang.HTML">
+                            <div class="cart-icon">
+                                <img src="IMG/logo-removebg-preview (2).png" alt="Giỏ hàng">
+                            </div>
+                            <span id="cart-count">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <div class="login-container">
+        <form id="loginForm" onsubmit="return validateForm()">
+            <h2>Đăng Nhập</h2>
+
+            <div class="form-group">
+                <label for="username">Tên tài khoản:</label>
+                <input type="text" id="username" name="username" placeholder="Nhập tên tài khoản...">
+                <div id="username-error-message" class="error-message"></div>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="Nhập Email...">
+                <div id="email-error-message" class="error-message"></div>
+            </div>
+
+            <div class="form-group">
+                <label for="p-number">Số điện thoại:</label>
+                <input type="text" id="p-number" name="number" placeholder="Nhập số điện thoại...">
+                <div id="p-number-error-message" class="error-message"></div>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Mật khẩu:</label>
+                <input type="password" id="password" name="password" placeholder="Nhập mật khẩu... (Ít nhất 8 kí tự)">
+                <div id="password-error-message" class="error-message"></div>
+            </div>
+
+
+            <div class="form-group">
+                <label for="re-pass">Nhập lại mật khẩu:</label>
+                <input type="password" id="re-pass" name="re-pass" placeholder="Nhập lại mật khẩu...">
+                <div id="re-pass-error-message" class="error-message"></div>
+            </div>
+
+            <button type="submit">Đăng ký</button>
+        </form>
+    </div>
+
+    <footer class="chan-trang">
+        <div class="chan-trang-logo">
+            <img src="IMG/logo100.png" alt="Logo" />
+        </div>
+        <div class="chan-trang-mang-xa-hoi">
+            <a href="#"><img src="IMG/Facebook-removebg-preview.png" alt="Facebook"></a>
+            <a href="#"><img src="IMG/instagrom-removebg-preview.png" alt="Instagram"></a>
+            <a href="#"><img src="IMG/tiktok-removebg-preview.png" alt="TikTok"></a>
+            <a href="#"><img src="IMG/Zalo-removebg-preview.png" alt="Zalo"></a>
+        </div>
+        <div class="chan-trang-thong-tin">
+            <p><span>📍</span> Số 6-8 Đường Láng, Đống Đa, Hà Nội</p>
+            <p><span>✉️</span> contact@bookverse.com</p>
+        </div>
+        <a href="tel:+1234567890" class="call-button">
+            <i class="fas fa-phone"></i>
+        </a>
+        <a href="IMG/https://zalo.me/0355006639" class="chat-button">
+            <i class="fas fa-comments"></i>
+        </a>
+    </footer>
+
+    <script src="Register.JS"></script>
+    <script src="TrangChu.JS"></script>
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.3/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+</body>
+
+</html>

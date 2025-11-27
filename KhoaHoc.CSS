@@ -1,0 +1,485 @@
+/* Reset CSS */
+*:not(.navbar) {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F6F1E9;
+}
+
+/* Navbar */
+.navbar {
+    position: fixed;
+    top: 0px;
+    width: 100%;
+    background: #E4E0E1;
+    color: #fff;
+    padding: 15px 0;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    z-index: 10000;
+}
+
+.navbar-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+    color: #f0a500;
+    text-decoration: none;
+    font-size: 1.8em;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.logo:hover {
+    color: #ffd700;
+}
+
+.logo-image {
+    height: 50px;
+    margin-right: 10px;
+}
+
+/* Search container */
+.search-container {
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+    width: 500px;
+}
+
+.search-input {
+    border: none;
+    padding: 10px 15px;
+    width: 1020px;
+    font-size: 1em;
+    outline: none;
+}
+
+.search-input::placeholder {
+    color: #777;
+}
+
+.search-button {
+    background-color: #f0a500;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 1.2em;
+    transition: background-color 0.3s;
+}
+
+.search-button:hover {
+    background-color: #e69500;
+}
+
+/* Navigation links */
+.nav-links {
+    display: flex;
+    list-style: none;
+    margin-left: auto;
+}
+
+.nav-links li {
+    margin-left: 25px;
+}
+
+.nav-links a {
+    color: #000000;
+    text-decoration: none;
+    font-size: 1em;
+    padding: 8px 0;
+    position: relative;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #e5c511;
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 0;
+    height: 2px;
+    background-color: #e5c511;
+    transition: width 0.3s;
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+    width: 100%;
+}
+
+/* Cart with count */
+.cart {
+    position: relative;
+}
+
+#cart-count {
+    position: absolute;
+    top: -10px;
+    right: -15px;
+    background-color: red;
+    color: #fff;
+    border-radius: 50%;
+    padding: 3px 6px;
+    font-size: 0.8em;
+}
+
+
+
+/* Định dạng banner */
+.banner {
+    background-color: #F6F1E9;
+    width: 100%;
+    height: 1050px;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+    text-align: center;
+    text-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.banner h1 {
+    font-size: 4em;
+    margin-bottom: 0.3em;
+    font-weight: bold;
+    color: #f0a500;
+}
+
+.banner p {
+    font-size: 1.8em;
+    color: #ffffff;
+}
+
+.banner a {
+    text-decoration: none;
+}
+
+
+.KhungHinhNa {
+    background-color: #00457c;
+    color: #fff;
+    padding: 10px 20px;
+}
+
+
+.search-bar {
+    display: flex;
+    gap: 5px;
+}
+
+.search-bar input {
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.search-bar button {
+    padding: 5px 10px;
+    border: none;
+    background-color: #0073e6;
+    color: #fff;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+nav a {
+    color: #fff;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    display: flex;
+    margin: 20px;
+    border: 1px solid #CDC7BE;
+    width: 95%;
+    height: 800px;
+
+}
+
+.sidebar {
+    width: 200px;
+    height: 250px;
+    background-color: #CDC7BE;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    margin: 15px;
+}
+
+.sidebar a{
+    color: black;
+}
+
+.sidebar h3 {
+    margin-bottom: 10px;
+    color: black;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar li {
+    margin-bottom: 10px;
+}
+
+.sidebar .active {
+    font-weight: bold;
+    color: #0073e6;
+}
+
+.sidebar a:hover{
+    color: red;
+}
+
+.book-grid {
+    width: 80%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 10px;
+}
+
+.book-item:hover {
+    transform: scale(1.05);
+   
+}
+
+.book-item {
+    background-color: #fff;
+    padding: 15px;
+    text-align: center;
+   margin: 10px;
+    border-radius: 8px;
+    height: 350px;
+    width: 300px;
+}
+
+.book-item img {
+    width: 150px;
+    height: 150px;
+   
+    margin-bottom: 10px;
+}
+
+.book-item h4 {
+    font-size: 16px;
+    margin-bottom: 5px;
+    color: black;
+
+}
+
+.book-item p {
+    margin-bottom: 5px;
+    color: black;
+}
+
+.book-item .price {
+    font-weight: bold;
+    color: red;
+    text-decoration: underline;
+    margin-bottom: 10px;
+}
+
+.book-item button {
+    padding: 5px 10px;
+    border: none;
+    background-color: #0073e6;
+    color: #fff;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+
+/* Định dạng phần sách bán chạy */
+.sach-ban-chay {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.sach-ban-chay h2 {
+    margin-bottom: 20px;
+    font-size: 2.5em;
+    color: #1a1a2e;
+}
+
+.books {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.book {
+    background-color: #ffffff;
+    padding: 15px;
+    border-radius: 10px;
+    width: 270px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.book:hover {
+    transform: translateY(-5px);
+}
+
+.book img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.book p {
+    margin: 15px 0;
+    font-size: 1.1em;
+    font-weight: bold;
+    color: #333;
+}
+
+.book span {
+    display: block;
+    margin: 5px 0;
+    color: #e94560;
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+.book button {
+    background-color: #1A9EDB;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.book button:hover {
+    background-color: #d49400;
+}
+
+
+/* Giỏ hàng */
+.cart-icon {
+    position: relative;
+}
+
+.cart-icon img {
+    width: 30px;
+    height: 30px;
+}
+
+
+
+/* Footer */
+.chan-trang {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #d0c7bb;
+    padding: 20px 0;
+}
+
+.chan-trang-logo img {
+    width: 60px;
+    height: auto;
+}
+
+.chan-trang-mang-xa-hoi {
+    display: flex;
+    gap: 15px;
+}
+
+.chan-trang-mang-xa-hoi a img {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.chan-trang-mang-xa-hoi a img:hover {
+    transform: scale(1.1);
+}
+
+.chan-trang-thong-tin {
+    text-align: left;
+    color: #333;
+    font-size: 0.9em;
+}
+
+.chan-trang-thong-tin p {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin: 5px 0;
+}
+
+.call-button,
+.chat-button {
+    position: fixed;
+    left: 20px;
+    background-color: #8D7B68;
+    color: white;
+    padding: 15px;
+    border-radius: 50px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: pulse 1s infinite;
+}
+
+.call-button {
+    bottom: 80px;
+}
+
+.chat-button {
+    bottom: 20px;
+    background-color: #8D7B68;
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.2);
+    }
+}
